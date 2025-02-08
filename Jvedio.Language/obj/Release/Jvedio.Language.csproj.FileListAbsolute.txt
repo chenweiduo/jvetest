@@ -1,0 +1,17 @@
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\bin\Release\Jvedio.Language.dll
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\bin\Release\Jvedio.Language.pdb
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\bin\Release\zh-CN\Jvedio.Language.resources.dll
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\bin\Release\ja-JP\Jvedio.Language.resources.dll
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\bin\Release\en-US\Jvedio.Language.resources.dll
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\obj\Release\Jvedio.Language.csprojAssemblyReference.cache
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\obj\Release\Jvedio.Language.Resources.Resources.resources
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\obj\Release\Jvedio.Language.Resources.Resources.zh-CN.resources
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\obj\Release\Jvedio.Language.Resources.Resources.ja-JP.resources
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\obj\Release\Jvedio.Language.Resources.Resources.en-US.resources
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\obj\Release\Jvedio.Language.csproj.GenerateResource.cache
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\obj\Release\Jvedio.Language.csproj.CoreCompileInputs.cache
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\obj\Release\zh-CN\Jvedio.Language.resources.dll
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\obj\Release\ja-JP\Jvedio.Language.resources.dll
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\obj\Release\en-US\Jvedio.Language.resources.dll
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\obj\Release\Jvedio.Language.dll
+C:\Users\chen\source\repos\Jvedio\Jvedio.Language\obj\Release\Jvedio.Language.pdb
